@@ -1,0 +1,319 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/*
+ * OS Portfolio — Theme system
+ * Two palettes share the same token names so `[data-theme]` is the only
+ * selector that needs to change. Components must read from these CSS
+ * variables; no hardcoded hex values in component files.
+ */
+
+:root {
+	/* Classic 95 (default) */
+	--win-bg: #c0c0c0;
+	--win-bg-light: #dfdfdf;
+	--win-border-dark: #808080;
+	--win-border-darker: #000000;
+	--win-titlebar-from: #000080;
+	--win-titlebar-to: #1084d0;
+	--win-titlebar-inactive: #808080;
+	--win-text: #000000;
+	--win-titlebar-text: #ffffff;
+	--win-accent: #008080;
+	--win-highlight: #000080;
+	--win-desktop-band-1: #a0f0e8;
+	--win-desktop-band-2: #70e0d8;
+	--win-desktop-band-3: #40c8c0;
+	--win-desktop-band-4: #20a0a0;
+
+	/* Typography */
+	--font-chrome: 'Pixelify Sans';
+	--font-body: 'Inter';
+	--font-mono: 'JetBrains Mono';
+
+	/* App-specific era-authentic palettes (Classic 95) */
+
+	/* Encarta 95 — muted, sophisticated reference work */
+	--win-encarta-bg: #F0EDE8;
+	--win-encarta-sidebar: #E3DFD8;
+	--win-encarta-text: #333333;
+	--win-encarta-accent: #666666;
+	--win-encarta-gold: #C9A84C;
+	--win-encarta-cream: #F5F0E0;
+
+	/* Microsoft Bob — warm, playful room chrome */
+	--win-bob-wall: #F5DEB3;
+	--win-bob-floor: #8B7355;
+	--win-bob-sky: #87CEEB;
+	--win-bob-speech-bg: #FFFFF0;
+	--win-bob-accent: #FF8C00;
+	--win-bob-guide: #CD853F;
+
+	/* GeoCities — web-safe high-saturation starfield */
+	--win-gc-bg: #000000;
+	--win-gc-heading: #FF00FF;
+	--win-gc-link: #00FFFF;
+	--win-gc-text: #00FF00;
+	--win-gc-accent: #FFFF00;
+	--win-gc-highlight: #FF0000;
+	--win-gc-secondary: #008080;
+	--win-gc-visit: #800080;
+	--win-gc-bg-light: #FFFFCC;
+
+	/* Winamp — dark media player chrome */
+	--win-winamp-bg: #1A1A1A;
+	--win-winamp-text: #00FF00;
+	--win-winamp-dim: #00CC00;
+	--win-winamp-highlight: #FFFFFF;
+	--win-winamp-title: #0000FF;
+	--win-winamp-button: #333333;
+	--win-winamp-silver: #C0C0C0;
+
+	/* ICQ instant messenger — status and chat chrome */
+	--win-icq-bg: #F0F0F0;
+	--win-icq-online: #00CC00;
+	--win-icq-dnd: #FF0000;
+	--win-icq-away: #FFCC00;
+	--win-icq-offline: #999999;
+	--win-icq-uin: #0066CC;
+	--win-icq-msg-bg: #FFFFF0;
+	--win-icq-tab: #E0E0E0;
+	--win-icq-tab-active: #F0F0F0;
+
+	/* Windows 98 system accents — title-bar teal etc. */
+	--win98-active-title: #008080;
+	--win98-inactive-title: #587AB1;
+	--win98-button-face: #B4C3DC;
+	--win98-hilight: #008080;
+
+	/* Win95 WordPad / Quick View document chrome */
+	--win-wordpad-page: #FFFFFF;
+	--win-wordpad-ruler: #E0E0E0;
+	--win-wordpad-toolbar: #C0C0C0;
+	--win-wordpad-margin: #D4E8F8;
+	--win-quickview-bg: #FFFFFF;
+	--win-quickview-pane: #F5F5F0;
+	--win-quickview-status: #C0C0C0;
+
+	/* BSOD — Recycle Bin easter egg parody */
+	--win-bsod-bg: #000080;
+	--win-bsod-text: #FFFFFF;
+	--win-bsod-accent: #FFFF00;
+
+	/* Trash / junk-drawer — Recycle Bin alt palette */
+	--win-trash-bg: #8B7355;
+	--win-trash-text: #4A3728;
+	--win-trash-highlight: #FF0000;
+	--win-trash-border: #A0522D;
+}
+
+[data-theme='modern'] {
+	--win-bg: #ece6f0;
+	--win-bg-light: #ffffff;
+	--win-border-dark: #9b8fb0;
+	--win-border-darker: #4a3f5c;
+	--win-titlebar-from: #6c4fd6;
+	--win-titlebar-to: #a86fe0;
+	--win-titlebar-inactive: #c8bfd9;
+	--win-text: #1f1530;
+	--win-titlebar-text: #ffffff;
+	--win-accent: #2dd4bf;
+	--win-highlight: #6c4fd6;
+	--win-desktop-band-1: #d0e8ff;
+	--win-desktop-band-2: #a8c8ff;
+	--win-desktop-band-3: #8098f0;
+	--win-desktop-band-4: #6878e0;
+
+	/* Typography */
+	--font-chrome: 'Pixelify Sans';
+	--font-body: 'Inter';
+	--font-mono: 'JetBrains Mono';
+
+	/* App-specific era-authentic palettes (Modern) */
+
+	/* Encarta 95 — muted, sophisticated reference work */
+	--win-encarta-bg: #F2EFF6;
+	--win-encarta-sidebar: #E8E3EF;
+	--win-encarta-text: #2D223D;
+	--win-encarta-accent: #6C5A8A;
+	--win-encarta-gold: #D4A84C;
+	--win-encarta-cream: #FAF6F0;
+
+	/* Microsoft Bob — warm, playful room chrome */
+	--win-bob-wall: #F5E4C6;
+	--win-bob-floor: #9A826B;
+	--win-bob-sky: #A8D8E8;
+	--win-bob-speech-bg: #FFFDF5;
+	--win-bob-accent: #FF9F43;
+	--win-bob-guide: #C9875F;
+
+	/* GeoCities — web-safe high-saturation starfield */
+	--win-gc-bg: #0A0014;
+	--win-gc-heading: #FF33FF;
+	--win-gc-link: #33FFFF;
+	--win-gc-text: #39FF14;
+	--win-gc-accent: #FFFF33;
+	--win-gc-highlight: #FF3333;
+	--win-gc-secondary: #2DD4BF;
+	--win-gc-visit: #A855F7;
+	--win-gc-bg-light: #FFFDE0;
+
+	/* Winamp — dark media player chrome */
+	--win-winamp-bg: #1F1B2E;
+	--win-winamp-text: #39FF14;
+	--win-winamp-dim: #2DD4BF;
+	--win-winamp-highlight: #FFFFFF;
+	--win-winamp-title: #6C4FD6;
+	--win-winamp-button: #3A344D;
+	--win-winamp-silver: #D4CFE0;
+
+	/* ICQ instant messenger — status and chat chrome */
+	--win-icq-bg: #F3F0F7;
+	--win-icq-online: #22C55E;
+	--win-icq-dnd: #EF4444;
+	--win-icq-away: #F59E0B;
+	--win-icq-offline: #9B8FB0;
+	--win-icq-uin: #6C4FD6;
+	--win-icq-msg-bg: #FFFDF5;
+	--win-icq-tab: #E8E3EF;
+	--win-icq-tab-active: #F3F0F7;
+
+	/* Windows 98 system accents — title-bar teal etc. */
+	--win98-active-title: #2DD4BF;
+	--win98-inactive-title: #9B8FB0;
+	--win98-button-face: #E0D8EB;
+	--win98-hilight: #2DD4BF;
+
+	/* Win95 WordPad / Quick View document chrome */
+	--win-wordpad-page: #FFFFFF;
+	--win-wordpad-ruler: #E8E3EF;
+	--win-wordpad-toolbar: #D4CFE0;
+	--win-wordpad-margin: #D4F5EF;
+	--win-quickview-bg: #FFFFFF;
+	--win-quickview-pane: #F7F5FA;
+	--win-quickview-status: #D4CFE0;
+
+	/* BSOD — Recycle Bin easter egg parody */
+	--win-bsod-bg: #1E1B4B;
+	--win-bsod-text: #FFFFFF;
+	--win-bsod-accent: #FACC15;
+
+	/* Trash / junk-drawer — Recycle Bin alt palette */
+	--win-trash-bg: #9A826B;
+	--win-trash-text: #4A3728;
+	--win-trash-highlight: #EF4444;
+	--win-trash-border: #B46B4C;
+}
+
+@layer base {
+	/* Prevent the desktop shell from bounce-scrolling / rubber-banding on
+	 * touch devices and from chaining scroll to the document. Non-color,
+	 * behavior-only global rule. */
+	html,
+	body {
+		/* The OS shell is a single fixed-size screen: lock the document so it
+	 * can never scroll (or rubber-band on touch), even if a maximized window
+	 * or 100vw element would otherwise induce scroll. In-window scroll bodies
+	 * keep their own `overflow:auto` and are unaffected. Behavior-only rule. */
+		height: 100%;
+		overflow: hidden;
+		overscroll-behavior: none;
+	}
+
+	/* Focus ring for all interactive elements — uses theme highlight. */
+	:focus-visible {
+		outline: 2px solid var(--win-highlight);
+		outline-offset: 2px;
+	}
+
+	/* Global reduced-motion safety net. */
+	@media (prefers-reduced-motion: reduce) {
+		*,
+		*::before,
+		*::after {
+			animation-duration: 0.01ms !important;
+			animation-iteration-count: 1 !important;
+			transition-duration: 0.01ms !important;
+			scroll-behavior: auto !important;
+		}
+	}
+
+	body {
+		background-color: var(--win-accent);
+		color: var(--win-text);
+		font-family: var(--font-body), system-ui, sans-serif;
+		/* Subtle tiled pixel-art wallpaper motif at very low contrast. */
+		background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='32' height='32' viewBox='0 0 32 32'%3E%3Cpath fill='%23ffffff' fill-opacity='0.06' d='M0 0h2v2H0zm4 4h2v2H4zm24 0h2v2h-2zm-24 24h2v2H4zm24 0h2v2h-2zM16 8h2v2h-2zm0 14h2v2h-2zM8 16h2v2H8zm14 0h2v2h-2z'/%3E%3C/svg%3E");
+	}
+}
+
+@layer components {
+	/* Raised bevel: top/left highlight, bottom/right shadow, outer dark frame. */
+	.win-panel-raised {
+		background-color: var(--win-bg);
+		border-style: solid;
+		border-width: 2px;
+		border-top-color: var(--win-bg-light);
+		border-left-color: var(--win-bg-light);
+		border-right-color: var(--win-border-dark);
+		border-bottom-color: var(--win-border-dark);
+		box-shadow: 1px 1px 0 0 var(--win-border-darker);
+		border-radius: 0;
+	}
+
+	/* Sunken/inset bevel for fields, screens, pressed states. */
+	.win-panel-sunken {
+		background-color: var(--win-bg);
+		border-style: solid;
+		border-width: 2px;
+		border-top-color: var(--win-border-dark);
+		border-left-color: var(--win-border-dark);
+		border-right-color: var(--win-bg-light);
+		border-bottom-color: var(--win-bg-light);
+		box-shadow: inset 1px 1px 0 0 var(--win-border-darker);
+		border-radius: 0;
+	}
+
+	/* Raised bevel button with pressed/sunken :active state. */
+	.win-button {
+		background-color: var(--win-bg);
+		border-style: solid;
+		border-width: 2px;
+		border-top-color: var(--win-bg-light);
+		border-left-color: var(--win-bg-light);
+		border-right-color: var(--win-border-dark);
+		border-bottom-color: var(--win-border-dark);
+		box-shadow: 1px 1px 0 0 var(--win-border-darker);
+		border-radius: 0;
+		padding: 3px 10px;
+		font-family: var(--font-chrome), monospace;
+		font-size: 13px;
+		color: var(--win-text);
+		font-smooth: never;
+		-webkit-font-smoothing: none;
+		cursor: default;
+		user-select: none;
+	}
+
+	.win-button:active,
+	.win-button[aria-pressed='true'] {
+		border-top-color: var(--win-border-dark);
+		border-left-color: var(--win-border-dark);
+		border-right-color: var(--win-bg-light);
+		border-bottom-color: var(--win-bg-light);
+		box-shadow: inset 1px 1px 0 0 var(--win-border-darker);
+		transform: translate(1px, 1px);
+	}
+
+	/* Chrome typography utilities. */
+	.win-font-chrome {
+		font-family: var(--font-chrome), monospace;
+		font-smooth: never;
+		-webkit-font-smoothing: none;
+	}
+
+	.win-font-mono {
+		font-family: var(--font-mono), monospace;
+	}
+}

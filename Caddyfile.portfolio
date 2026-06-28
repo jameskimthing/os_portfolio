@@ -1,0 +1,19 @@
+# Caddy site block for portfolio.jkim.app
+#
+# Include this file from your main Caddyfile:
+#   import /opt/os_portfolio/Caddyfile.portfolio
+#
+# Or paste the block below directly into your main Caddyfile.
+
+portfolio.jkim.app {
+	encode zstd gzip
+	root * /var/www/portfolio.jkim.app
+	try_files {path} /index.html
+	file_server
+
+	# Long-cache hashed Vite/SvelteKit assets (build/_app/immutable/)
+	header /_app/immutable/* Cache-Control "public, max-age=31536000, immutable"
+
+	# Don't cache the HTML shell
+	header /index.html Cache-Control "no-cache"
+}
