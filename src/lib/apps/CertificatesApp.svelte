@@ -11,9 +11,13 @@
 		{ id: 'featured' as const, label: 'Featured' }
 	];
 
+	const professionalCerts = $derived(certificates.filter((cert) => cert.kind === 'professional'));
+	const courseCerts = $derived(certificates.filter((cert) => cert.kind === 'course'));
+
 	const yearGroups = $derived(
 		Object.entries(
 			certificates.reduce<Record<string, Certificate[]>>((acc, cert) => {
+				if (!cert.date) return acc;
 				const year = cert.date.slice(0, 4);
 				(acc[year] ??= []).push(cert);
 				return acc;
@@ -23,7 +27,7 @@
 			.sort((a, b) => Number(b.year) - Number(a.year))
 	);
 
-	const featured = $derived(certificates.filter((cert) => cert.date.startsWith('2024')));
+	const featured = $derived(professionalCerts);
 
 	function setTab(id: TabId) {
 		activeTab = id;
@@ -46,23 +50,27 @@
 		<div class="cert-info">
 			<p class="cert-name">{cert.name}</p>
 			<p class="cert-issuer">{cert.issuer}</p>
-			<p class="cert-date">{cert.date}</p>
+			{#if cert.date}
+				<p class="cert-date">{cert.date}</p>
+			{/if}
 			<div class="verify-row">
 				<span class="verify-label">Verification:</span>
 				<input
 					type="text"
 					readonly
-					value={cert.verifyUrl}
+					value={cert.verifyUrl || 'Not available'}
 					class="verify-field"
 				/>
-				<a
-					href={cert.verifyUrl}
-					target="_blank"
-					rel="noopener noreferrer"
-					class="win-button verify-button"
-				>
-					Verify
-				</a>
+				{#if cert.verifyUrl}
+					<a
+						href={cert.verifyUrl}
+						target="_blank"
+						rel="noopener noreferrer"
+						class="win-button verify-button"
+					>
+						Verify
+					</a>
+				{/if}
 			</div>
 		</div>
 	</li>
@@ -88,7 +96,12 @@
 		<div class="sheet-body win-panel-sunken">
 			{#if activeTab === 'all'}
 				<ul class="cert-list">
-					{#each certificates as cert}
+					<li class="year-header">Professional Certifications</li>
+					{#each professionalCerts as cert}
+						{@render certificateRow(cert)}
+					{/each}
+					<li class="year-header">Other Certifications</li>
+					{#each courseCerts as cert}
 						{@render certificateRow(cert)}
 					{/each}
 				</ul>
@@ -102,7 +115,7 @@
 					{/each}
 				</ul>
 			{:else}
-				<p class="featured-note">Featured credentials — recently earned or distinguished.</p>
+				<p class="featured-note">Featured credentials — post-exam professional certifications.</p>
 				<ul class="cert-list">
 					{#each featured as cert}
 						{@render certificateRow(cert)}

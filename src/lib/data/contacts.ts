@@ -1,7 +1,5 @@
 /**
  * Contact app data.
- *
- * TODO: Replace placeholder email and LinkedIn URL with real values.
  */
 export interface ContactInfo {
 	email: string;
@@ -11,14 +9,8 @@ export interface ContactInfo {
 }
 
 export const contactInfo: ContactInfo = {
-	// TODO: Replace with real email address.
-	email: 'hello@jameskim.dev',
+	email: 'jamesk8@illinois.edu',
 	github: 'https://github.com/jameskimthing',
-	// TODO: Replace with real LinkedIn profile URL.
-	linkedin: '#TODO-linkedin-url',
-	// TODO: Replace with any additional links (blog, portfolio, etc.).
-	links: [
-		{ label: 'Personal Site', url: '#' },
-		{ label: 'Blog', url: '#' }
-	]
+	linkedin: 'https://www.linkedin.com/in/jameskimthing/',
+	links: [{ label: 'Personal Site', url: 'https://portfolio.jkim.app' }]
 };

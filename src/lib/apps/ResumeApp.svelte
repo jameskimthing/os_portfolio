@@ -117,7 +117,7 @@
 						>
 							Education
 						</h2>
-						<p class="text-xs">B.S. Computer Science — placeholder institution.</p>
+Bachelor in Information Science + Data Science, University of Illinois Urbana-Champaign — Freshman.
 					</section>
 
 					<section>
@@ -127,10 +127,13 @@
 						>
 							Skills
 						</h2>
-						<p class="text-xs leading-relaxed">
-							TypeScript, Svelte/SvelteKit, React, Node.js, Python, Tailwind CSS, cloud
-							infrastructure, UI/UX design.
-						</p>
+<p class="text-xs leading-relaxed">
+	Web (Intermediate–Advanced): JavaScript, TypeScript, React, Svelte, SvelteKit, HTML, CSS, Tailwind CSS.<br />
+	Backend (Intermediate–Advanced): AWS, GCP, Firebase, Supabase, Docker, Node.js, Express, REST API, SEO.<br />
+	AI/ML (Novice–Intermediate): TensorFlow, Python (NumPy, Matplotlib, Pandas), NLP, LSTMs, time series, text embedding, vector search.<br />
+	Mobile (Intermediate): Flutter, Dart, React Native.<br />
+	Other: Web scraping, caching, proxies, custom auth, Swagger, Linux, Godot, Unity, Three.js, browser extension development.
+</p>
 					</section>
 				</div>
 			{/if}

@@ -1,7 +1,5 @@
 /**
  * About app data.
- *
- * TODO: Replace placeholder values with real personal content and photo.
  */
 export interface AboutData {
 	name: string;
@@ -14,18 +12,13 @@ export interface AboutData {
 
 export const aboutData: AboutData = {
 	name: 'James Kim',
-	// TODO: Replace with real role/title.
-	role: 'Software Engineer',
-	// TODO: Replace with real location.
-	location: 'San Francisco, CA',
-	// TODO: Replace with real bio paragraph.
-	bio: 'Passionate builder of elegant, user-focused software. Experienced across the full stack, from interactive frontends to scalable backend services. Always learning, always shipping.',
-	// TODO: Replace with real background highlights.
+	role: 'Software Developer',
+	location: 'Champaign, IL',
+	bio: 'Software developer studying Information Science and Data Science at UIUC. I build web and mobile applications with Svelte, Flutter, Tailwind CSS, and Firebase — from browser extensions and real-time chat apps to telemedicine tools and education-service sites.',
 	background: [
-		'Background point one — TODO: replace with real detail.',
-		'Background point two — TODO: replace with real detail.',
-		'Background point three — TODO: replace with real detail.'
+		'Freshman at the University of Illinois Urbana-Champaign, majoring in Information Science and Data Science.',
+		'Tools I reach for most: TypeScript, Svelte/SvelteKit, React, Node.js, Express, Docker, Supabase, Tailwind CSS, Python, TensorFlow.',
+		'Shipped contracts include AI features and an Obsidian plugin for InfraNodus (Nodus Labs), the G-TELP English-proficiency education service homepage, and the Project GIVEN nonprofit site.'
 	],
-	// TODO: Drop photo in static/ and set the path, e.g. "/photo.jpg". Leave empty for placeholder box.
 	photoUrl: ''
 };

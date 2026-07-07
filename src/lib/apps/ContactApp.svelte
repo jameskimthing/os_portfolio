@@ -40,7 +40,6 @@
 		style="background-color: var(--win-icq-tab-active); border-color: var(--win-border-dark);"
 	>
 		<span class="win-font-chrome font-bold" style="color: var(--win-icq-uin);">ICQ</span>
-		<span class="win-font-mono" style="color: var(--win-icq-uin);">UIN: 123-456-789</span>
 		<span class="ml-auto flex items-center gap-1">
 			<span class="w-2 h-2 rounded-full" style="background-color: var(--win-icq-online);"></span>
 			Online

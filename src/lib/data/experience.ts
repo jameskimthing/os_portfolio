@@ -1,7 +1,5 @@
 /**
- * Experience app data — work history, headlined by Nodus Labs.
- *
- * TODO: Replace placeholder role, dates, and bullets with real details.
+ * Experience app data — work history.
  */
 export interface Job {
 	company: string;
@@ -13,30 +11,35 @@ export interface Job {
 
 export const jobs: Job[] = [
 	{
-		company: 'Nodus Labs',
-		// TODO: Replace with actual role at Nodus Labs.
-		role: 'Software Engineer',
-		// TODO: Replace with actual start/end dates.
-		startDate: '2023-01',
-		endDate: 'Present',
-		// TODO: Replace with actual responsibilities and achievements.
+		company: 'Nodus Labs | InfraNodus',
+		role: 'Freelance Contract Software Architect (remote, U.K.)',
+		startDate: '2024-03',
+		endDate: '2024-07',
 		bullets: [
-			'Leading TODO initiative — replace with real responsibility.',
-			'Delivering TODO feature — replace with real responsibility.',
-			'Collaborating with TODO teams — replace with real responsibility.'
+			'Implemented AI features for a paid browser extension (1000+ users) on text network analysis: topic filtering, intelligent search, and AI chat.',
+			'Built the backend in Express, Node.js, and Docker: text embedding and analysis, multi-source web scraping with proxies, caching, and vector search.',
+			'Added custom auth, request queuing, and load optimization; documented the API with Swagger.',
+			'Built an Obsidian plugin with context-aware file search, an interactive graph view, and AI topic summarization; shipped experimental AI chat interfaces for Telegram and WhatsApp.'
 		]
 	},
 	{
-		company: 'Previous Company',
-		// TODO: Replace with actual prior role.
-		role: 'Software Engineer',
-		// TODO: Replace with actual prior dates.
-		startDate: '2021-06',
-		endDate: '2022-12',
-		// TODO: Replace with actual prior responsibilities.
+		company: 'G-TELP | English Language Proficiency',
+		role: 'IT Developer, Web Division',
+		startDate: '2023-10',
+		endDate: '2024-01',
 		bullets: [
-			'Built and maintained TODO — replace with real responsibility.',
-			'Improved TODO metric — replace with real responsibility.'
+			'Built the new Official Education Service homepage (frontend, backend, UI/UX) with an interactive, highly responsive interface.',
+			'Built a separate admin page so non-technical staff could update site sections without engineering involvement.'
+		]
+	},
+	{
+		company: 'Project GIVEN',
+		role: 'Lead Developer & Designer',
+		startDate: '2023-06',
+		endDate: '2023-07',
+		bullets: [
+			'Programmed and designed the projectgiven.org homepage: main overview, separate tabs, and numerous image carousel cards with descriptions.',
+			'Built a separate admin page for non-technical administrators to update site content.'
 		]
 	}
 ];
